@@ -3,7 +3,7 @@
 # Work Distribution 
 
 ##  dongchao
-* Backlog(  points)
+* Backlog( 7 points)
 * 
 *
 
