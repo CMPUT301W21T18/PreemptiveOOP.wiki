@@ -2,12 +2,12 @@
 
 
 ## Team Members
-* dongchao
-* jkan
-* siru2
-* xiaolei6
-* xuanrui3
-* zihan6
+* [Dongchao👍/sorafeng](https://github.com/sorafeng)
+* [jkan🕛/JoshuaKan](https://github.com/JoshuaKan)        
+* [siru2🌟/DexZerddd](https://github.com/DexZerddd)
+* [xiaolei6🌸/xiaolei1998](https://github.com/xiaolei1998)
+* [xuanrui3⚡️/xuanrui-work](https://github.com/xuanrui-work)
+* [zihan6🐚/Beikewzh](https://github.com/Beikewzh)
 
 
 
