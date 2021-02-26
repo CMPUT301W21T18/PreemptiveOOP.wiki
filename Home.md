@@ -14,6 +14,6 @@
 ## Project Part 2 Deliverables
 * [Project Backlog](https://github.com/CMPUT301W21T18/PreemptiveOOP/projects/1)
 * [Object-Oriented Analysis ( UML Diagram)](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/Object-Oriented-Analysis.pdf)
-* [Work Distribution](https://github.com/CMPUT301W21T18/PreemptiveOOP/wiki/WorkDistribution(Part-2))
 * [User Interface Mockup](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/User%20Inferface%20Mockup.pdf)
 * [Story Board Sequence](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/Stroyboard(in%20PNG%20format).png)
+* [Work Distribution](https://github.com/CMPUT301W21T18/PreemptiveOOP/wiki/WorkDistribution(Part-2))
