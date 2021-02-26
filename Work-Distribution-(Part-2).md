@@ -6,7 +6,6 @@
 *
 
 
-
 ## Jiaxuan Kan
 * Storyboard
 * Interface Mockup
@@ -16,7 +15,6 @@
 ## Siru Chen
 * UML Diagram
 * 
-
 
 
 ## Xiaolei Zhang
