@@ -1,37 +1,37 @@
 # Work Distribution 
 
-##  Dongchao_Feng
+##  Dongchao Feng
 * Backlog (7 points)
 * UML Diagram
 *
 
 
 
-## Jiaxuan_Kan
+## Jiaxuan Kan
 * Storyboard
 * Interface Mockup
 *
 
 
-## Siru_Chen
+## Siru Chen
 * UML Diagram
 * 
 
 
 
-## Xiaolei_Zhang
+## Xiaolei Zhang
 * UML Diagram
 * Backlog(3 points)
 * Wiki construction
 
 
-## Xuanrui_Zeng
+## Xuanrui Zeng
 * Backlog (14 points)
 * UML Diagram
 *
 
 
-## Zihan_Wang
+## Zihan Wang
 * Interface Mockup
 *
 *
