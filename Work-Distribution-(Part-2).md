@@ -3,7 +3,7 @@
 # Work Distribution 
 
 ##  dongchao
-* Backlog( 7 points)
+* Backlog (7 points)
 * UML Diagram
 *
 
@@ -27,8 +27,8 @@
 * Wiki construction
 
 
-## xuanrui
-* Backlog(14 points)
+## xuanrui3
+* Backlog (14 points)
 * UML Diagram
 *
 
