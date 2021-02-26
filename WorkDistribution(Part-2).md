@@ -11,7 +11,7 @@
 
 ## jkan
 * Storyboard
-* 
+* Interface Mockup
 *
 
 
@@ -28,12 +28,12 @@
 
 
 ## xuanrui
-* Backlog(  points)
-*
+* Backlog(11 points)
+* UML Diagram
 *
 
 
 ## zihan6
-*
+* StoryBoard
 *
 *
