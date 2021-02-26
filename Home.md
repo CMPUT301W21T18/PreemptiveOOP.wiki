@@ -2,12 +2,12 @@
 
 
 ## Team Members
-* [Dongchao👍/sorafeng](https://github.com/sorafeng)
-* [jkan🕛/JoshuaKan](https://github.com/JoshuaKan)        
-* [siru2🌟/DexZerddd](https://github.com/DexZerddd)
-* [xiaolei6🌸/xiaolei1998](https://github.com/xiaolei1998)
-* [xuanrui3⚡️/xuanrui-work](https://github.com/xuanrui-work)
-* [zihan6🐚/Beikewzh](https://github.com/Beikewzh)
+* [Dongchao_Feng👍/sorafeng](https://github.com/sorafeng)
+* [Jiaxuan_Kan🕛/JoshuaKan](https://github.com/JoshuaKan)        
+* [Siru_Chen🌟/DexZerddd](https://github.com/DexZerddd)
+* [Xiaolei_Zhang🌸/xiaolei1998](https://github.com/xiaolei1998)
+* [Xuanrui_Zeng⚡️/xuanrui-work](https://github.com/xuanrui-work)
+* [Zihan_Wang🐚/Beikewzh](https://github.com/Beikewzh)
 
 
 
