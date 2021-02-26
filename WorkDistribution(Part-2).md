@@ -28,7 +28,7 @@
 
 
 ## xuanrui
-* Backlog(11 points)
+* Backlog(14 points)
 * UML Diagram
 *
 
