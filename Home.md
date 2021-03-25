@@ -24,3 +24,4 @@
 * [Object-Oriented Analysis, UML Diagram](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/UML.png)
 * [User Interface Mockup](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/(1.1)User%20Interface%20Mockup.pdf)
 * [Story Board Sequence](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/Storyboard.svg)
+* [Scrum Meeting](https://github.com/CMPUT301W21T18/PreemptiveOOP/wiki/scrum)
