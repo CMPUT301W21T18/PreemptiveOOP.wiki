@@ -28,3 +28,4 @@
 
 
 ## Project Part 4 Deliverables
+* [Scrum Meeting](https://github.com/CMPUT301W21T18/PreemptiveOOP/wiki/scrum-Meeting)
