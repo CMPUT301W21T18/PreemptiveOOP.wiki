@@ -29,3 +29,7 @@
 
 ## Project Part 4 Deliverables
 * [Scrum Meeting](https://github.com/CMPUT301W21T18/PreemptiveOOP/wiki/scrum-Meeting)
+* [Project Backlog](https://github.com/CMPUT301W21T18/PreemptiveOOP/projects/1)
+* [Object-Oriented Analysis, UML Diagram]
+* [User Interface Mockup]
+* [Story Board Sequence]
