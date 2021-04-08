@@ -32,5 +32,5 @@
 * [Project Backlog](https://github.com/CMPUT301W21T18/PreemptiveOOP/projects/1)
 * [Object-Oriented Analysis, UML Diagram](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/UML.png)
 * [User Interface Mockup](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/(1.2)User%20Interface%20Mockup.pdf)
-* [Story Board Sequence]
+* [Story Board Sequence](https://github.com/CMPUT301W21T18/PreemptiveOOP/blob/main/doc/storyboard4_1.png)
 * [Demo Video]
